@@ -492,7 +492,10 @@ if (!ua || ua.includes("Locket")) {
         use_thumbnails_in_timeline: "true",
         upload_use_webp_thumbnails: "true",
         persist_onboarding_step: "true",
-        onboarding_contact_permission_step: "true"
+        onboarding_contact_permission_step: "true",
+        history_undo_send_enabled: "true",
+        review_caption_location_enabled: "false",
+        liquid_glass_navigation_enabled: "1"
     });
 
     // ============================================================
