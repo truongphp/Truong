@@ -507,6 +507,7 @@ if (!ua || ua.includes("Locket")) {
         captions_enabled: "true",
         music_caption_enabled: "true",
         music_caption_song_preview_enabled: "true",
+        link_caption_enabled: "true",
         link_caption_link_enabled: "true",
         overlay_dynamic_captions: JSON.stringify([
             "standard", "poll", "color_palette", "review", "music", "location",
