@@ -59,7 +59,10 @@ if (!ua || ua.includes("Locket")) {
             photo_filters: "enabled",
             profile_cover: "enabled",
             profile_cover_photo: "enabled",
-            profile_customization: "enabled"
+            profile_customization: "enabled",
+            profile_customization: "enabled",
+            link_caption: "enabled",
+            link_captions: "enabled"
         }),
         upsell_features: JSON.stringify({
             app_icon_picker: false,
@@ -530,7 +533,7 @@ if (!ua || ua.includes("Locket")) {
                     { overlay_id: "caption:star_sign", source: "local", caption: { type: "star_sign" }, sort_order: 9 },
                     { overlay_id: "caption:quote", source: "local", caption: { type: "quote" }, sort_order: 10 },
                     { overlay_id: "caption:breaking_news", source: "local", caption: { type: "breaking_news" }, sort_order: 11 },
-                    { overlay_id: "caption:link", source: "local", caption: { type: "link" }, overlay_type: "caption", sort_order: 12 },
+                    { overlay_id: "caption:link", source: "local", caption: { type: "link" }, sort_order: 3 },
                     { overlay_id: "caption:live", source: "local", caption: { type: "live" }, sort_order: 13 },
                     { overlay_id: "caption:locket_count", source: "local", caption: { type: "locket_count" }, sort_order: 14 }
                 ]
