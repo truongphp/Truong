@@ -510,7 +510,7 @@ if (!ua || ua.includes("Locket")) {
         link_caption_link_enabled: "true",
         overlay_dynamic_captions: JSON.stringify([
             "standard", "poll", "color_palette", "review", "music", "location",
-            "weather", "time", "streak", "star_sign", "party_time", "locket_count",
+            "weather", "time", "streak", "star_sign", "link", "party_time", "locket_count",
             "good_morning", "goodnight", "ootd", "miss_you", "custom", "phunu_2010", "halloween_2026"
         ]),
         overlay_items: JSON.stringify([
